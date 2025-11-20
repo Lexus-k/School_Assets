@@ -1,0 +1,13 @@
+{
+    "name": "lexus-k/school-assets", 
+    "description": "My LavaLust Project",
+    "authors": [
+        {
+            "name": "Lexus-k", 
+            "email": "kchrstophr@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^7.4 || ^8.0"
+    }
+}
